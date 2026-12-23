@@ -1,0 +1,344 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+  "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+  "transactions": [
+    {
+      "tx": "0x0e27237bc73f5d4e0393cc9afaddcb832919d71f38f38e64becdafa2fb7ddc96",
+      "sender": "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+      "method": "deploy",
+      "args": [],
+      "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+      "address": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "vote": "MAJORITY_AGREE",
+      "mode": "NORMAL",
+      "created": "2026-12-23T05:19:15.531481+00:00",
+      "execution": "SUCCESS",
+      "votes": {
+        "agree": 3,
+        "idle": 2
+      }
+    },
+    {
+      "tx": "0x5396cde744e0f6d2d9743a78160d64b9ca7ed10c73317df5818512f57bdff9ce",
+      "sender": "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+      "method": "report",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "OUT",
+        "NEW",
+        "I handed 24 totes to the shop."
+      ],
+      "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+      "address": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "vote": "MAJORITY_AGREE",
+      "mode": "NORMAL",
+      "created": "2026-12-23T05:20:01.397829+00:00",
+      "execution": "SUCCESS",
+      "votes": {
+        "agree": 3,
+        "idle": 1,
+        "disagree": 1
+      },
+      "id": "c59729c5c1439873b9efb56fb0278747a01319658aed8be5d91d165c7d3dbe20"
+    },
+    {
+      "tx": "0xf39727a733c78d34222878e784fa9616b362ed2ade1a8392114086adce23a4eb",
+      "sender": "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+      "method": "report",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "OUT",
+        "c59729c5c1439873b9efb56fb0278747a01319658aed8be5d91d165c7d3dbe20",
+        "I received 24 totes from the depot."
+      ],
+      "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+      "address": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "vote": "MAJORITY_AGREE",
+      "mode": "NORMAL",
+      "created": "2026-12-23T05:20:48.000793+00:00",
+      "execution": "SUCCESS",
+      "votes": {
+        "agree": 3,
+        "idle": 2
+      },
+      "id": "e51699ed47ff903d4d8718a3a69451bc652e8b9ff72c925895e4c24aeb2e3d02"
+    },
+    {
+      "tx": "0x92cfa02c2f9cff6a0cc6f4b7be576d5fa3297713ebca5251130ddb1afdfc276c",
+      "sender": "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+      "method": "report",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "RET",
+        "NEW",
+        "I returned 9 totes to the depot."
+      ],
+      "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+      "address": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "vote": "MAJORITY_AGREE",
+      "mode": "NORMAL",
+      "created": "2026-12-23T05:21:33.783973+00:00",
+      "execution": "SUCCESS",
+      "votes": {
+        "idle": 2,
+        "agree": 3
+      },
+      "id": "6760c7b2f1d52729ac36e767c1d965270f2f16cf9d89ce1f6fef9dc799650ada"
+    },
+    {
+      "tx": "0x5fc3ef6545672230eb4fd727b4866289888f6f690fc3241c789b05215f6786ac",
+      "sender": "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+      "method": "report",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "RET",
+        "6760c7b2f1d52729ac36e767c1d965270f2f16cf9d89ce1f6fef9dc799650ada",
+        "I received 8 totes back from the shop."
+      ],
+      "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+      "address": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "vote": "MAJORITY_AGREE",
+      "mode": "NORMAL",
+      "created": "2026-12-23T05:22:21.268813+00:00",
+      "execution": "SUCCESS",
+      "votes": {
+        "agree": 3,
+        "idle": 2
+      },
+      "id": "185cb9b62583af8ac168929897e1f31b0320b390c020ef8312d8f24fa53e7d57"
+    },
+    {
+      "tx": "0xe10c02fede6d379a093f4e2435a1ca84ecf86bc913bd90eb50e0fa95896ef6ae",
+      "sender": "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+      "method": "report",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "RET",
+        "185cb9b62583af8ac168929897e1f31b0320b390c020ef8312d8f24fa53e7d57",
+        "I received 9 totes back from the shop."
+      ],
+      "sha256": "a91fbf5f9982ad9753a4e507ecd367ce4a2a8c1d792bc2669fcf36cdbfef137e",
+      "address": "0xEeEe8ae7171274CD66bB4Fe045B9e9254bb725bf",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "vote": "MAJORITY_AGREE",
+      "mode": "NORMAL",
+      "created": "2026-12-23T05:23:09.153658+00:00",
+      "execution": "SUCCESS",
+      "votes": {
+        "idle": 2,
+        "agree": 3
+      },
+      "id": "ac845f669bda08f7a837a950a472ada03f4cd453b638b07a39b1417cd45212ee"
+    }
+  ],
+  "reads": [
+    {
+      "method": "revision",
+      "args": [
+        "c59729c5c1439873b9efb56fb0278747a01319658aed8be5d91d165c7d3dbe20"
+      ],
+      "expected": {
+        "after": 0,
+        "before": 0,
+        "changed_by": "depot",
+        "delta": 0,
+        "depot": "0x3ab84361cdb59b9d0253537a2700dccf0c7c636c",
+        "previous": "NEW",
+        "reports": {
+          "depot": {
+            "flow": "SENT",
+            "note": "I handed 24 totes to the shop.",
+            "units": 24
+          }
+        },
+        "schema": 1,
+        "shop": "0x93a932c8003b94a528c24b0cc181da7e890b9134",
+        "status": "WAITING",
+        "ticket": "OUT"
+      }
+    },
+    {
+      "method": "revision",
+      "args": [
+        "e51699ed47ff903d4d8718a3a69451bc652e8b9ff72c925895e4c24aeb2e3d02"
+      ],
+      "expected": {
+        "after": 24,
+        "before": 0,
+        "changed_by": "shop",
+        "delta": 24,
+        "depot": "0x3ab84361cdb59b9d0253537a2700dccf0c7c636c",
+        "previous": "c59729c5c1439873b9efb56fb0278747a01319658aed8be5d91d165c7d3dbe20",
+        "reports": {
+          "depot": {
+            "flow": "SENT",
+            "note": "I handed 24 totes to the shop.",
+            "units": 24
+          },
+          "shop": {
+            "flow": "RECEIVED",
+            "note": "I received 24 totes from the depot.",
+            "units": 24
+          }
+        },
+        "schema": 1,
+        "shop": "0x93a932c8003b94a528c24b0cc181da7e890b9134",
+        "status": "POSTED",
+        "ticket": "OUT"
+      }
+    },
+    {
+      "method": "revision",
+      "args": [
+        "6760c7b2f1d52729ac36e767c1d965270f2f16cf9d89ce1f6fef9dc799650ada"
+      ],
+      "expected": {
+        "after": 24,
+        "before": 24,
+        "changed_by": "shop",
+        "delta": 0,
+        "depot": "0x3ab84361cdb59b9d0253537a2700dccf0c7c636c",
+        "previous": "NEW",
+        "reports": {
+          "shop": {
+            "flow": "SENT",
+            "note": "I returned 9 totes to the depot.",
+            "units": 9
+          }
+        },
+        "schema": 1,
+        "shop": "0x93a932c8003b94a528c24b0cc181da7e890b9134",
+        "status": "WAITING",
+        "ticket": "RET"
+      }
+    },
+    {
+      "method": "revision",
+      "args": [
+        "185cb9b62583af8ac168929897e1f31b0320b390c020ef8312d8f24fa53e7d57"
+      ],
+      "expected": {
+        "after": 24,
+        "before": 24,
+        "changed_by": "depot",
+        "delta": 0,
+        "depot": "0x3ab84361cdb59b9d0253537a2700dccf0c7c636c",
+        "previous": "6760c7b2f1d52729ac36e767c1d965270f2f16cf9d89ce1f6fef9dc799650ada",
+        "reports": {
+          "depot": {
+            "flow": "RECEIVED",
+            "note": "I received 8 totes back from the shop.",
+            "units": 8
+          },
+          "shop": {
+            "flow": "SENT",
+            "note": "I returned 9 totes to the depot.",
+            "units": 9
+          }
+        },
+        "schema": 1,
+        "shop": "0x93a932c8003b94a528c24b0cc181da7e890b9134",
+        "status": "MISMATCH",
+        "ticket": "RET"
+      }
+    },
+    {
+      "method": "revision",
+      "args": [
+        "ac845f669bda08f7a837a950a472ada03f4cd453b638b07a39b1417cd45212ee"
+      ],
+      "expected": {
+        "after": 15,
+        "before": 24,
+        "changed_by": "depot",
+        "delta": -9,
+        "depot": "0x3ab84361cdb59b9d0253537a2700dccf0c7c636c",
+        "previous": "185cb9b62583af8ac168929897e1f31b0320b390c020ef8312d8f24fa53e7d57",
+        "reports": {
+          "depot": {
+            "flow": "RECEIVED",
+            "note": "I received 9 totes back from the shop.",
+            "units": 9
+          },
+          "shop": {
+            "flow": "SENT",
+            "note": "I returned 9 totes to the depot.",
+            "units": 9
+          }
+        },
+        "schema": 1,
+        "shop": "0x93a932c8003b94a528c24b0cc181da7e890b9134",
+        "status": "POSTED",
+        "ticket": "RET"
+      }
+    },
+    {
+      "method": "current",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "OUT"
+      ],
+      "expected": "e51699ed47ff903d4d8718a3a69451bc652e8b9ff72c925895e4c24aeb2e3d02"
+    },
+    {
+      "method": "current",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "RET"
+      ],
+      "expected": "ac845f669bda08f7a837a950a472ada03f4cd453b638b07a39b1417cd45212ee"
+    },
+    {
+      "method": "current",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "UNUSED"
+      ],
+      "expected": "NEW"
+    },
+    {
+      "method": "outstanding",
+      "args": [
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c",
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134"
+      ],
+      "expected": "15"
+    },
+    {
+      "method": "outstanding",
+      "args": [
+        "0x93a932C8003B94a528c24B0cc181DA7E890b9134",
+        "0x3ab84361cdB59b9D0253537A2700dccf0c7c636c"
+      ],
+      "expected": "0"
+    },
+    {
+      "method": "revision",
+      "args": [
+        "absent"
+      ],
+      "expected": ""
+    }
+  ]
+}
